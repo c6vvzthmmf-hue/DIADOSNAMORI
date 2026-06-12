@@ -1,0 +1,188 @@
+/* ================================
+   DIA DOS NAMORADOS — style.css
+================================ */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fff0f3;
+  color: #333;
+}
+
+/* LOGO */
+.logo {
+  background-color: #c0002a;
+  color: white;
+  font-size: 1.6rem;
+  font-weight: bold;
+  padding: 1rem 2rem;
+  letter-spacing: 1px;
+}
+
+/* BANNER */
+.banner {
+  height: 300px;
+  background-image: url('https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=1600&q=80');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.banner h1 {
+  color: #fff;
+  font-size: 2.8rem;
+  text-shadow: 2px 2px 8px black;
+  background-color: rgba(0, 0, 0, 0.35);
+  padding: 0.5rem 1.5rem;
+  border-radius: 6px;
+}
+
+/* LAYOUT */
+.layout {
+  display: flex;
+  max-width: 1200px;
+  margin: 2rem auto;
+  gap: 0;
+  padding: 0 1rem;
+}
+
+/* MENU LATERAL (5%) */
+.menu {
+  width: 5%;
+  min-width: 130px;
+  background-color: #c0002a;
+  padding: 1.5rem 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  border-radius: 8px 0 0 8px;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.85rem;
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  transform: rotate(180deg);
+  padding: 1rem 0.4rem;
+  border-radius: 4px;
+  transition: background 0.2s;
+  text-align: center;
+}
+
+.menu a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.menu a.ativo {
+  background-color: rgba(255, 255, 255, 0.3);
+  border-left: 3px solid #ffd6e0;
+}
+
+/* CONTEÚDO */
+.conteudo {
+  flex: 1;
+  background: white;
+  padding: 2rem 2.5rem;
+  border-radius: 0 8px 8px 0;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.conteudo h2 {
+  color: #c0002a;
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+  margin-top: 1.5rem;
+  border-bottom: 2px solid #ffd6e0;
+  padding-bottom: 0.4rem;
+}
+
+.conteudo h2:first-child {
+  margin-top: 0;
+}
+
+.conteudo h3 {
+  color: #a8002a;
+  font-size: 1.15rem;
+  margin: 1.5rem 0 0.5rem;
+}
+
+.conteudo p {
+  margin-bottom: 1rem;
+  line-height: 1.8;
+  text-align: justify;
+}
+
+.conteudo img {
+  width: 100%;
+  max-height: 320px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin: 1rem 0 1.5rem;
+  border: 3px solid #ffd6e0;
+}
+
+.conteudo ul {
+  margin: 0.5rem 0 1rem 1.5rem;
+  line-height: 2;
+}
+
+blockquote {
+  border-left: 4px solid #c0002a;
+  background: #fff0f3;
+  color: #7a0020;
+  font-style: italic;
+  padding: 1rem 1.5rem;
+  margin: 1.5rem 0;
+  border-radius: 0 6px 6px 0;
+}
+
+/* RODAPÉ */
+.rodape {
+  background-color: #c0002a;
+  color: white;
+  text-align: center;
+  padding: 1.2rem;
+  margin-top: 2rem;
+  font-size: 0.95rem;
+}
+
+/* RESPONSIVO */
+@media (max-width: 700px) {
+  .layout {
+    flex-direction: column;
+  }
+
+  .menu {
+    width: 100%;
+    flex-direction: row;
+    border-radius: 8px 8px 0 0;
+    padding: 0.8rem;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .menu a {
+    writing-mode: horizontal-tb;
+    transform: none;
+    padding: 0.5rem 1rem;
+  }
+
+  .conteudo {
+    border-radius: 0 0 8px 8px;
+  }
+
+  .banner h1 {
+    font-size: 1.8rem;
+  }
+}
